@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.0', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+      - name: Validate PHP syntax
+        run: find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l
+      - name: Install gettext
+        if: matrix.php == '8.3'
+        run: sudo apt-get update && sudo apt-get install -y gettext
+      - name: Validate translations
+        if: matrix.php == '8.3'
+        run: |
+          msgfmt --check-format --check-header -o /tmp/wkgb-lite-pay-en_US.mo languages/wkgb-lite-pay-en_US.po
+          msgcmp --use-fuzzy languages/wkgb-lite-pay-en_US.po languages/wkgb-lite-pay.pot

@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WKGB Lite Pay 1.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/wxcydzcc/wkgb-lite-pay/issues\n"
+"PO-Revision-Date: 2026-08-27 21:00+0800\n"
+"Last-Translator: WKGB Lite Pay contributors\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "WKGB 轻量会员下载"
+msgstr "WKGB Lite Membership & Downloads"
+
+# Plugin header description.
+msgid "易支付积分充值、会员开通和收费下载。"
+msgstr "Epay-powered points recharge, memberships, and paid downloads."
+
+msgid "WKGB 会员下载"
+msgstr "WKGB Membership & Downloads"
+
+msgid "会员下载"
+msgstr "Membership & Downloads"
+
+msgid "支付设置"
+msgstr "Payment Settings"
+
+msgid "订单记录"
+msgstr "Orders"
+
+msgid "易支付接口地址"
+msgstr "Epay API URL"
+
+msgid "必须使用 HTTPS，填写到易支付网站根目录。"
+msgstr "HTTPS is required. Enter the root URL of your Epay gateway."
+
+msgid "商户 ID"
+msgstr "Merchant ID"
+
+msgid "商户密钥"
+msgstr "Merchant Key"
+
+msgid "留空则保持现有密钥"
+msgstr "Leave blank to keep the current key"
+
+msgid "密钥不会在页面中回显。"
+msgstr "The saved key is never displayed on this page."
+
+msgid "积分兑换比例"
+msgstr "Points Exchange Rate"
+
+msgid "积分 / 元"
+msgstr "points / CNY"
+
+msgid "最低充值"
+msgstr "Minimum Recharge"
+
+msgid "元"
+msgstr "CNY"
+
+msgid "月度会员"
+msgstr "Monthly Membership"
+
+msgid "年度会员"
+msgstr "Annual Membership"
+
+msgid "永久会员"
+msgstr "Lifetime Membership"
+
+msgid "积分"
+msgstr "points"
+
+msgid "会员中心"
+msgstr "Member Center"
+
+msgid "打开会员中心"
+msgstr "Open Member Center"
+
+msgid "启用插件后自动创建"
+msgstr "Created automatically when the plugin is activated"
+
+msgid "异步通知地址"
+msgstr "Webhook URL"
+
+msgid "订单号"
+msgstr "Order Number"
+
+msgid "用户"
+msgstr "User"
+
+msgid "类型"
+msgstr "Type"
+
+msgid "金额"
+msgstr "Amount"
+
+msgid "状态"
+msgstr "Status"
+
+msgid "时间"
+msgstr "Date"
+
+msgid "收费内容与下载"
+msgstr "Paid Content & Downloads"
+
+msgid "价格（积分）"
+msgstr "Price (points)"
+
+msgid "下载地址"
+msgstr "Download URL"
+
+msgid "有下载地址时显示下载框；使用 <code>[wkgb_protected]隐藏内容[/wkgb_protected]</code> 可保护文章片段。所有有效会员免费访问。"
+msgstr "A download box appears when a download URL is set. Use <code>[wkgb_protected]protected content[/wkgb_protected]</code> to protect part of a post. Active members receive free access."
+
+msgid "WKGB 积分与会员"
+msgstr "WKGB Points & Membership"
+
+msgid "积分余额"
+msgstr "Points Balance"
+
+msgid "会员类型"
+msgstr "Membership Plan"
+
+msgid "普通用户"
+msgstr "Standard User"
+
+msgid "到期时间"
+msgstr "Expiration Date"
+
+msgid "永久会员留空。"
+msgstr "Leave blank for lifetime membership."
+
+msgid "管理员调整"
+msgstr "Administrator adjustment"
+
+msgid "数据表创建失败："
+msgstr "Failed to create database tables: "
+
+msgid "易支付充值"
+msgstr "Epay recharge"
+
+msgid "购买参数无效。"
+msgstr "Invalid purchase parameters."
+
+msgid "积分不足，请先充值或开通会员。"
+msgstr "Insufficient points. Please recharge or purchase a membership first."
+
+msgid "会员方案无效。"
+msgstr "Invalid membership plan."
+
+msgid "订单创建失败。"
+msgstr "Failed to create the order."
+
+msgid "登录后可查看积分、会员和购买记录。"
+msgstr "Sign in to view your points, membership, and purchase history."
+
+msgid "当前积分"
+msgstr "Current Points"
+
+msgid "会员状态"
+msgstr "Membership Status"
+
+msgid "充值积分"
+msgstr "Recharge Points"
+
+msgid "开通会员"
+msgstr "Purchase Membership"
+
+msgid "最近订单"
+msgstr "Recent Orders"
+
+msgid "登录后可以充值积分。"
+msgstr "Sign in to recharge points."
+
+msgid "充值金额（元）"
+msgstr "Recharge Amount (CNY)"
+
+#, php-format
+msgid "1 元兑换 %1$s 积分，最低充值 %2$s 元。"
+msgstr "CNY 1 equals %1$s points. Minimum recharge: CNY %2$s."
+
+msgid "立即支付"
+msgstr "Pay Now"
+
+msgid "登录后可以开通会员。"
+msgstr "Sign in to purchase a membership."
+
+msgid "有效期 1 个月"
+msgstr "Valid for 1 month"
+
+msgid "灵活体验"
+msgstr "Flexible"
+
+msgid "会员内容免费阅读"
+msgstr "Read member content at no extra cost"
+
+msgid "收费资源免费下载"
+msgstr "Download paid resources at no extra cost"
+
+msgid "到期后可随时续费"
+msgstr "Renew whenever you need"
+
+msgid "有效期 1 年"
+msgstr "Valid for 1 year"
+
+msgid "推荐"
+msgstr "Recommended"
+
+msgid "全年无需重复开通"
+msgstr "One purchase covers the full year"
+
+msgid "永久有效"
+msgstr "Never expires"
+
+msgid "一步到位"
+msgstr "Best long-term value"
+
+msgid "会员内容永久免费"
+msgstr "Lifetime access to member content"
+
+msgid "无需续费，长期有效"
+msgstr "No renewals required"
+
+msgid "立即开通"
+msgstr "Get Membership"
+
+msgid "此部分为会员或付费内容。"
+msgstr "This section is available to members or after purchase."
+
+msgid "资源下载"
+msgstr "Resource Download"
+
+msgid "你已拥有该资源的下载权限。"
+msgstr "You have access to this download."
+
+msgid "安全下载"
+msgstr "Secure Download"
+
+msgid "购买后即可下载该资源，会员可直接下载。"
+msgstr "Purchase this resource to download it. Active members can download it directly."
+
+msgid "付费内容"
+msgstr "Paid Content"
+
+#, php-format
+msgid "%s 积分"
+msgstr "%s points"
+
+msgid "登录后购买"
+msgstr "Sign In to Purchase"
+
+#, php-format
+msgid "当前积分：%s"
+msgstr "Current points: %s"
+
+msgid "积分不足"
+msgstr "Insufficient Points"
+
+#, php-format
+msgid "还差 %s 积分，请先充值或开通会员。"
+msgstr "You need %s more points. Please recharge or purchase a membership first."
+
+msgid "去充值或开通会员"
+msgstr "Recharge or Get Membership"
+
+msgid "使用积分购买"
+msgstr "Purchase with Points"
+
+msgid "充值或开会员"
+msgstr "Recharge or Get Membership"
+
+msgid "登录"
+msgstr "Sign In"
+
+msgid "会员"
+msgstr "Member"
+
+#, php-format
+msgid "%1$s（至 %2$s）"
+msgstr "%1$s (until %2$s)"
+
+msgid "暂无订单。"
+msgstr "No orders yet."
+
+msgid "积分充值"
+msgstr "Points Recharge"
+
+msgid "收费下载"
+msgstr "Paid Download"
+
+msgid "已完成"
+msgstr "Completed"
+
+msgid "待支付"
+msgstr "Pending Payment"
+
+msgid "已过期"
+msgstr "Expired"
+
+msgid "失败"
+msgstr "Failed"
+
+msgid "订单"
+msgstr "Order"
+
+msgid "金额/积分"
+msgstr "Amount / Points"
+
+#, php-format
+msgid "¥%s"
+msgstr "CNY %s"
+
+msgid "操作过于频繁，请稍后再试。"
+msgstr "Too many requests. Please try again later."
+
+msgid "请求受限"
+msgstr "Rate Limited"
+
+#, php-format
+msgid "充值金额应在 %s 至 10000 元之间。"
+msgstr "The recharge amount must be between CNY %s and CNY 10,000."
+
+msgid "支付接口尚未配置完成，请联系管理员。"
+msgstr "The payment gateway is not fully configured. Please contact the administrator."
+
+msgid "订单创建失败，请稍后重试。"
+msgstr "The order could not be created. Please try again later."
+
+#, php-format
+msgid "积分充值 %s"
+msgstr "Points recharge: %s"
+
+msgid "正在前往收银台"
+msgstr "Redirecting to Checkout"
+
+msgid "正在前往易支付收银台"
+msgstr "Redirecting to Epay Checkout"
+
+msgid "订单正在安全创建，请稍候……"
+msgstr "Your order is being created securely. Please wait…"
+
+msgid "继续前往收银台"
+msgstr "Continue to Checkout"
+
+msgid "支付成功，积分已经到账。"
+msgstr "Payment successful. Your points have been credited."
+
+msgid "支付结果验证失败，请在订单记录中确认。"
+msgstr "Payment verification failed. Please check your order history."
+
+#, php-format
+msgid "开通%s"
+msgstr "Purchase %s"
+
+msgid "会员已经开通。"
+msgstr "Your membership is now active."
+
+msgid "收费内容不存在。"
+msgstr "The paid content does not exist."
+
+#, php-format
+msgid "购买：%s"
+msgstr "Purchase: %s"
+
+msgid "购买成功。"
+msgstr "Purchase successful."
+
+msgid "没有该资源的下载权限。"
+msgstr "You do not have permission to download this resource."
+
+msgid "无权下载"
+msgstr "Download Not Allowed"

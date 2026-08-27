@@ -1,0 +1,520 @@
+# Translation template for WKGB Lite Pay.
+# Copyright (C) 2026 WKGB Lite Pay contributors
+# This file is distributed under the same license as the WKGB Lite Pay package.
+# WKGB Lite Pay contributors, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WKGB Lite Pay 1.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/wxcydzcc/wkgb-lite-pay/issues\n"
+"POT-Creation-Date: 2026-08-27 20:52+0800\n"
+"PO-Revision-Date: 2026-08-27 21:00+0800\n"
+"Last-Translator: WKGB Lite Pay contributors\n"
+"Language-Team: Translators\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-wkgb-pay-admin.php:23
+msgid "WKGB 会员下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:23
+msgid "会员下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:24
+msgid "支付设置"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:25 includes/class-wkgb-pay-admin.php:79
+msgid "订单记录"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:56
+msgid "WKGB 轻量会员下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:59
+msgid "易支付接口地址"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:59
+msgid "必须使用 HTTPS，填写到易支付网站根目录。"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:60
+msgid "商户 ID"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:61
+msgid "商户密钥"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:61
+msgid "留空则保持现有密钥"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:61
+msgid "密钥不会在页面中回显。"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:62
+msgid "积分兑换比例"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:62
+msgid "积分 / 元"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:63
+msgid "最低充值"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:63
+msgid "元"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:64 includes/class-wkgb-pay-admin.php:116
+#: includes/class-wkgb-pay-frontend.php:102
+#: includes/class-wkgb-pay-frontend.php:205
+#: includes/class-wkgb-pay-payment.php:182
+msgid "月度会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:64 includes/class-wkgb-pay-admin.php:65
+#: includes/class-wkgb-pay-admin.php:66 includes/class-wkgb-pay-admin.php:79
+#: includes/class-wkgb-pay-frontend.php:118
+msgid "积分"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:65 includes/class-wkgb-pay-admin.php:116
+#: includes/class-wkgb-pay-frontend.php:103
+#: includes/class-wkgb-pay-frontend.php:205
+#: includes/class-wkgb-pay-payment.php:182
+msgid "年度会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:66 includes/class-wkgb-pay-admin.php:116
+#: includes/class-wkgb-pay-frontend.php:104
+#: includes/class-wkgb-pay-frontend.php:203
+#: includes/class-wkgb-pay-payment.php:182
+msgid "永久会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:67 includes/class-wkgb-pay-db.php:301
+msgid "会员中心"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:67
+msgid "打开会员中心"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:67
+msgid "启用插件后自动创建"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:68
+msgid "异步通知地址"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:79
+msgid "订单号"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:79
+msgid "用户"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:79
+#: includes/class-wkgb-pay-frontend.php:218
+msgid "类型"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:79
+msgid "金额"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:79
+#: includes/class-wkgb-pay-frontend.php:218
+msgid "状态"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:79
+#: includes/class-wkgb-pay-frontend.php:218
+msgid "时间"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:88
+msgid "收费内容与下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:95
+msgid "价格（积分）"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:96
+msgid "下载地址"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:97
+msgid ""
+"有下载地址时显示下载框；使用 <code>[wkgb_protected]隐藏内容[/"
+"wkgb_protected]</code> 可保护文章片段。所有有效会员免费访问。"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:114
+msgid "WKGB 积分与会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:115
+msgid "积分余额"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:116
+msgid "会员类型"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:116
+#: includes/class-wkgb-pay-frontend.php:200
+msgid "普通用户"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:117
+msgid "到期时间"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:117
+msgid "永久会员留空。"
+msgstr ""
+
+#: includes/class-wkgb-pay-admin.php:140
+msgid "管理员调整"
+msgstr ""
+
+#: includes/class-wkgb-pay-db.php:97
+msgid "数据表创建失败："
+msgstr ""
+
+#: includes/class-wkgb-pay-db.php:206
+msgid "易支付充值"
+msgstr ""
+
+#: includes/class-wkgb-pay-db.php:222
+msgid "购买参数无效。"
+msgstr ""
+
+#: includes/class-wkgb-pay-db.php:233
+msgid "积分不足，请先充值或开通会员。"
+msgstr ""
+
+#: includes/class-wkgb-pay-db.php:254 includes/class-wkgb-pay-payment.php:184
+msgid "会员方案无效。"
+msgstr ""
+
+#: includes/class-wkgb-pay-db.php:272
+msgid "订单创建失败。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:47
+msgid "登录后可查看积分、会员和购买记录。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:56
+msgid "当前积分"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:57
+msgid "会员状态"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:60
+#: includes/class-wkgb-pay-frontend.php:73
+msgid "充值积分"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:61
+#: includes/class-wkgb-pay-frontend.php:96
+#: includes/class-wkgb-pay-frontend.php:216
+msgid "开通会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:63
+msgid "最近订单"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:71
+msgid "登录后可以充值积分。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:84
+msgid "充值金额（元）"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:85
+#, php-format
+msgid "1 元兑换 %1$s 积分，最低充值 %2$s 元。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:86
+msgid "立即支付"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:94
+msgid "登录后可以开通会员。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:102
+msgid "有效期 1 个月"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:102
+msgid "灵活体验"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:102
+#: includes/class-wkgb-pay-frontend.php:103
+msgid "会员内容免费阅读"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:102
+#: includes/class-wkgb-pay-frontend.php:103
+#: includes/class-wkgb-pay-frontend.php:104
+msgid "收费资源免费下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:102
+msgid "到期后可随时续费"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:103
+msgid "有效期 1 年"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:103
+msgid "推荐"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:103
+msgid "全年无需重复开通"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:104
+msgid "永久有效"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:104
+msgid "一步到位"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:104
+msgid "会员内容永久免费"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:104
+msgid "无需续费，长期有效"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:123
+msgid "立即开通"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:135
+msgid "此部分为会员或付费内容。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:163
+msgid "资源下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:163
+msgid "你已拥有该资源的下载权限。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:163
+msgid "安全下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:165
+msgid "购买后即可下载该资源，会员可直接下载。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:174
+#: includes/class-wkgb-pay-frontend.php:216
+msgid "付费内容"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:174
+#: includes/class-wkgb-pay-frontend.php:220
+#, php-format
+msgid "%s 积分"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:176
+msgid "登录后购买"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:179
+#, php-format
+msgid "当前积分：%s"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:182
+msgid "积分不足"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:182
+#, php-format
+msgid "还差 %s 积分，请先充值或开通会员。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:183
+msgid "去充值或开通会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:187
+msgid "使用积分购买"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:187
+msgid "充值或开会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:195
+msgid "登录"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:206
+msgid "会员"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:207
+#, php-format
+msgid "%1$s（至 %2$s）"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:214
+msgid "暂无订单。"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:216
+msgid "积分充值"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:216
+msgid "收费下载"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:217
+msgid "已完成"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:217
+msgid "待支付"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:217
+msgid "已过期"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:217
+msgid "失败"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:218
+msgid "订单"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:218
+msgid "金额/积分"
+msgstr ""
+
+#: includes/class-wkgb-pay-frontend.php:220
+#, php-format
+msgid "¥%s"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:38
+msgid "操作过于频繁，请稍后再试。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:38
+msgid "请求受限"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:50
+#, php-format
+msgid "充值金额应在 %s 至 10000 元之间。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:53
+msgid "支付接口尚未配置完成，请联系管理员。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:57
+msgid "订单创建失败，请稍后重试。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:74
+#, php-format
+msgid "积分充值 %s"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:81
+msgid "正在前往收银台"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:82
+msgid "正在前往易支付收银台"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:82
+msgid "订单正在安全创建，请稍候……"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:87
+msgid "继续前往收银台"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:174
+msgid "支付成功，积分已经到账。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:174
+msgid "支付结果验证失败，请在订单记录中确认。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:186
+#, php-format
+msgid "开通%s"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:187
+msgid "会员已经开通。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:195
+msgid "收费内容不存在。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:207
+#, php-format
+msgid "购买：%s"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:212
+msgid "购买成功。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:224
+msgid "没有该资源的下载权限。"
+msgstr ""
+
+#: includes/class-wkgb-pay-payment.php:224
+msgid "无权下载"
+msgstr ""
+
+# Plugin header description.
+msgid "易支付积分充值、会员开通和收费下载。"
+msgstr ""
