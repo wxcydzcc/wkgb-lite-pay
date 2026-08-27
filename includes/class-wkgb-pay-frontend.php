@@ -14,6 +14,31 @@ final class WKGB_Pay_Frontend {
         add_shortcode('wkgb_download', array(__CLASS__, 'download_shortcode'));
         add_shortcode('wkgb_protected', array(__CLASS__, 'protected_shortcode'));
         add_filter('the_content', array(__CLASS__, 'append_download_box'), 30);
+        add_filter('wp_nav_menu_items', array(__CLASS__, 'auth_menu_items'), 10, 2);
+        add_action('wp_enqueue_scripts', array(__CLASS__, 'enqueue_auth_menu_assets'));
+    }
+
+    public static function enqueue_auth_menu_assets() {
+        if (!is_user_logged_in()) {
+            wp_enqueue_style('wkgb-auth-menu', WKGB_PAY_URL . 'assets/wkgb-auth-menu.css', array(), WKGB_PAY_VERSION);
+        }
+    }
+
+    public static function auth_menu_items($items, $args) {
+        if (is_user_logged_in() || empty($args->theme_location) || 'header' !== $args->theme_location) {
+            return $items;
+        }
+
+        $account_url = WKGB_Pay_Payment::account_url();
+        $login_url = wp_login_url($account_url);
+        $items .= '<li class="menu-item wkgb-auth-menu wkgb-auth-menu-login"><div class="menu-item-wrapper"><a rel="nofollow" href="' . esc_url($login_url) . '"><span>' . esc_html__('登录', 'wkgb-lite-pay') . '</span></a></div></li>';
+
+        if (get_option('users_can_register')) {
+            $register_url = add_query_arg('redirect_to', $account_url, wp_registration_url());
+            $items .= '<li class="menu-item wkgb-auth-menu wkgb-auth-menu-register"><div class="menu-item-wrapper"><a rel="nofollow" href="' . esc_url($register_url) . '"><span>' . esc_html__('注册', 'wkgb-lite-pay') . '</span></a></div></li>';
+        }
+
+        return $items;
     }
 
     public static function enqueue_assets() {

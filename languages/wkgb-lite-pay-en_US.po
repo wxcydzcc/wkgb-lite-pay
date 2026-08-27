@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: WKGB Lite Pay 1.1.0\n"
+"Project-Id-Version: WKGB Lite Pay 1.1.1\n"
 "Report-Msgid-Bugs-To: https://github.com/wxcydzcc/wkgb-lite-pay/issues\n"
 "PO-Revision-Date: 2026-08-27 21:00+0800\n"
 "Last-Translator: WKGB Lite Pay contributors\n"
@@ -273,6 +273,9 @@ msgstr "Recharge or Get Membership"
 
 msgid "登录"
 msgstr "Sign In"
+
+msgid "注册"
+msgstr "Register"
 
 msgid "会员"
 msgstr "Member"

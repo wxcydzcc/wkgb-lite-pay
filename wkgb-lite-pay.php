@@ -3,7 +3,7 @@
  * Plugin Name: WKGB 轻量会员下载
  * Description: 易支付积分充值、会员开通和收费下载。
  * Plugin URI: https://github.com/wxcydzcc/wkgb-lite-pay
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: WKGB
  * Author URI: https://github.com/wxcydzcc
  * Requires at least: 6.8
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('WKGB_PAY_VERSION', '1.1.0');
+define('WKGB_PAY_VERSION', '1.1.1');
 define('WKGB_PAY_FILE', __FILE__);
 define('WKGB_PAY_DIR', plugin_dir_path(__FILE__));
 define('WKGB_PAY_URL', plugin_dir_url(__FILE__));

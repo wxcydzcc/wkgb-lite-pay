@@ -4,7 +4,7 @@ Tags: epay, membership, points, paid content, downloads
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,6 +42,10 @@ Users first recharge points through Epay, then spend points on a membership or c
 No. Financial and entitlement data are retained to prevent accidental loss.
 
 == Changelog ==
+
+= 1.1.1 =
+
+* Added guest-only Login and Register buttons to the header navigation.
 
 = 1.1.0 =
 

@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here.
 
+## 1.1.1 — 2026-08-27
+
+- Added guest-only Login and Register buttons to the assigned header navigation.
+- Added responsive button styling and automatic hiding for signed-in users.
+
 ## 1.1.0 — 2026-08-27
 
 - Added complete English localization while retaining the default Chinese interface.

@@ -15,6 +15,7 @@ WKGB Lite Pay intentionally keeps the payment flow simple: users recharge points
 - Paid post sections with `[wkgb_protected]...[/wkgb_protected]`
 - Paid downloads with authorization checks and nonce-protected redirects
 - Member center with balance, plans, and recent orders
+- Guest-only Login and Register buttons in the assigned header navigation
 - Mobile-friendly, high-contrast interface
 - Chinese interface by default with a complete English (`en_US`) translation
 - No WooCommerce dependency
